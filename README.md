@@ -7,7 +7,7 @@ This repository is the public concept and architecture write-up for the project.
 | | |
 |---|---|
 | **Try it** | [rag.ruelabion.com](https://rag.ruelabion.com), a browser-only edition that runs on five sample documents |
-| **Author** | [Ruel T. Abion](https://ruelabion.com), independent AI and cloud systems architect |
+| **Author** | [Ruel T. Abion](https://ruelabion.com), senior full-stack engineer for web, AI and AWS |
 | **Code** | Available on request. See [Requesting the code](#requesting-the-code) |
 
 ## What it does
